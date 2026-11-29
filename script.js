@@ -157,8 +157,8 @@ const textos = {
           }
 };
           }
-        }
-      }
+  }
+  }
 }
 
 const categorias = [
